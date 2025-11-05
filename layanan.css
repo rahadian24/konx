@@ -1,0 +1,94 @@
+.penyambungan-baru {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.penyambungan-baru p strong {
+  color: #0072bb;
+}
+
+.promo-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.promo-text h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.promo-text p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.promo-image img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50px;
+  max-width: 100%;
+}
+
+.hashtag {
+  background-color: rgba(255, 255, 255, 0.2);
+  display: inline-block;
+  margin-top: 15px;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+/* === NAVBAR === */
+.navbar {
+  background-color: #0056a6;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  width: 100%;
+}
+
+.navdiv {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+  cursor: pointer;
+  object-fit: contain;
+} 
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffde59;
+}/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: auto;
+  max-width: 100%;
+}

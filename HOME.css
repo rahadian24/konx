@@ -1,0 +1,308 @@
+/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+html, body {
+  height: 100%;
+  background-color: #f8fafc;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background-color: #0056a6;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navdiv {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+  cursor: pointer;
+  object-fit: contain;
+} 
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffde59;
+}
+
+/* === SLIDER === */
+/* === SLIDER FULL WIDTH === */
+.container {
+  padding: 0;
+  background-color: #b7e0e6; /* warna latar belakang seperti di gambar */
+}
+
+.slider-wrapper {
+  position: relative;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  overflow: hidden;
+}
+
+.slider {
+  display: flex;
+  aspect-ratio: 16 / 6; /* ubah rasio lebih melebar seperti di contoh */
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  border-radius: 0;
+  box-shadow: none;
+  background-color: #b7e0e6; /* biar menyatu di sela antar slide */
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.slider img {
+  flex: 1 0 100%;
+  scroll-snap-align: start;
+  object-fit: contain; /* supaya seluruh gambar terlihat penuh tanpa crop */
+  width: 100%;
+  height: auto;
+  background-color: #f0f2f2; /* warna latar belakang di pinggir gambar */
+}
+
+/* === SLIDER NAVIGATION DOTS === */
+.slider-nav {
+  display: flex;
+  gap: 0.75rem;
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.slider-nav a {
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+  background-color: #fff;
+  opacity: 0.5;
+  transition: opacity 250ms ease, transform 250ms ease;
+}
+
+.slider-nav a:hover {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+/* === LAYANAN INFO === */
+.layanan-info {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #fff;
+}
+
+.layanan-info h1 {
+  font-size: 32px;
+  color: #555;
+  font-weight: 600;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ddd;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.layanan-info p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+}
+
+/* === LAYANAN ONLINE === */
+.layanan-online {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.layanan-container {
+  display: flex;
+  background-color: #009ec6;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.layanan-content {
+  flex: 1;
+  color: white;
+  padding: 40px;
+}
+
+.layanan-image {
+  flex: 1.2;
+}
+
+.layanan-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.layanan-content h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.layanan-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.btn-layanan {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid white;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-layanan:hover {
+  background-color: white;
+  color: #009ec6;
+}
+
+.simulasi {
+  margin-top: 15px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* === FOOTER === */
+.footer {
+  background: linear-gradient(to right, #0797a6, #115c6c);
+  color: white;
+  padding: 2rem 4rem;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #c7edf2;
+  padding-bottom: 1.5rem;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+  margin: 0 1rem;
+}
+
+.footer-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+/* --- Bagian Hubungi Kami --- */
+.contact-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.contact-logo {
+  width: 120px;
+  height: auto;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+/* --- Bagian Ikuti Kami --- */
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icons img {
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  transition: transform 0.2s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+/* --- Bagian Bawah Footer --- */
+.go-top {
+  background-color: rgba(0, 0, 0, 0.25);
+  border: none;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-left: auto;
+}
+
+.go-top:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* --- Responsif --- */
+@media (max-width: 800px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
